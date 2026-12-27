@@ -1,0 +1,30 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: pet-shop-deployment
+  labels:
+    app: pet-shop
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: pet-shop
+  template:
+    metadata:
+      labels:
+        app: pet-shop
+    spec:
+      containers:
+        - name: pet-shop
+          image: sandeepakshay6699/pet-shop:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 8080
+              protocol: TCP
+          resources:
+            requests:
+              cpu: 100m
+              memory: 256Mi
+            limits:
+              cpu: 500m
+              memory: 512Mi
