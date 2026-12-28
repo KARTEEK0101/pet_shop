@@ -42,7 +42,7 @@ Amazon EKS
     |
     v
 Pet Shop Application
-```
+
 
 ## Technologies Used
 
