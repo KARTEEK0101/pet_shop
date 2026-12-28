@@ -1,0 +1,14 @@
+
+metadata:
+  name: {{ include "myApp-chart.fullname" . }}
+  labels:
+    {{- include "myApp-chart.labels" . | nindent 4 }}
+spec:
+  type: {{ .Values.service.type }}
+  ports:
+    - port: {{ .Values.service.port }}
+      targetPort: 8080
+      protocol: TCP
+      name: http
+  selector:
+    {{- include "myApp-chart.selectorLabels" . | nindent 4 }}

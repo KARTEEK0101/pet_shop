@@ -1,0 +1,20 @@
+# Vim temporary files
+*.swp
+*.swo
+*~
+
+# Helm
+*.tgz
+charts/
+
+# Java / Maven
+target/
+*.class
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
