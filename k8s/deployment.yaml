@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: pet-shop
-          image: sandeepakshay6699/pet-shop:74e7cbb6b33c6da66780328875c9e69444b3cb84
+          image: sandeepakshay6699/pet-shop:e22dcb5
           imagePullPolicy: Always
           ports:
             - containerPort: 8080
